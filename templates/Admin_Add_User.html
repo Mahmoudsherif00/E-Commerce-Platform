@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add User | Admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/Admin_Add_User.css') }}">
+</head>
+
+<body class="admin-bg">
+
+    <!-- Navigation Bar -->
+    <nav class="admin-navbar">
+        <span class="navbar-brand">⚙️ Admin Dashboard</span>
+        <div class="nav-actions">
+            <a href="{{ url_for('Admin') }}" class="nav-btn">← Back to Dashboard</a>
+            <a href="{{ url_for('logout') }}" class="nav-btn">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Form Card -->
+    <div class="page-center">
+        <div class="form-card">
+            <h3>Add New User</h3>
+
+            <form action="/save" method="post">
+                <label class="form-label">Full Name</label>
+                <input type="text" name="username" class="custom-input" placeholder="Enter full name" required>
+
+                <label class="form-label">Email</label>
+                <input type="email" name="email" class="custom-input" placeholder="Enter email" required>
+
+                <label class="form-label">Password</label>
+                <input type="password" name="password" class="custom-input" placeholder="Min 6 characters" required minlength="6">
+
+                <label class="form-label">Role</label>
+                <select name="role" class="custom-select">
+                    <option value="User">User</option>
+                    <option value="Admin">Admin</option>
+                </select>
+
+                <button type="submit" class="submit-btn">Create User</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>

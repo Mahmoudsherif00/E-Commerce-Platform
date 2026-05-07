@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 49.99,
+    "image": "https://picsum.photos/seed/headphones/300/300"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 89.99,
+    "image": "https://picsum.photos/seed/smartwatch/300/300"
+  },
+  {
+    "id": 3,
+    "name": "Gaming Mouse",
+    "category": "Electronics",
+    "price": 29.99,
+    "image": "https://picsum.photos/seed/mouse/300/300"
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 79.99,
+    "image": "https://picsum.photos/seed/keyboard/300/300"
+  },
+  {
+    "id": 5,
+    "name": "USB-C Charger",
+    "category": "Accessories",
+    "price": 19.99,
+    "image": "https://picsum.photos/seed/charger/300/300"
+  },
+  {
+    "id": 6,
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 34.99,
+    "image": "https://picsum.photos/seed/laptopstand/300/300"
+  },
+  {
+    "id": 7,
+    "name": "Backpack",
+    "category": "Fashion",
+    "price": 39.99,
+    "image": "https://picsum.photos/seed/backpack/300/300"
+  },
+  {
+    "id": 8,
+    "name": "Sneakers",
+    "category": "Fashion",
+    "price": 59.99,
+    "image": "https://picsum.photos/seed/sneakers/300/300"
+  },
+  {
+    "id": 9,
+    "name": "T-Shirt",
+    "category": "Fashion",
+    "price": 14.99,
+    "image": "https://picsum.photos/seed/tshirt/300/300"
+  },
+  {
+    "id": 10,
+    "name": "Jeans",
+    "category": "Fashion",
+    "price": 44.99,
+    "image": "https://picsum.photos/seed/jeans/300/300"
+  },
+  {
+    "id": 11,
+    "name": "Sunglasses",
+    "category": "Fashion",
+    "price": 24.99,
+    "image": "https://picsum.photos/seed/sunglasses/300/300"
+  },
+  {
+    "id": 12,
+    "name": "Coffee Maker",
+    "category": "Home Appliances",
+    "price": 69.99,
+    "image": "https://picsum.photos/seed/coffeemaker/300/300"
+  },
+  {
+    "id": 13,
+    "name": "Blender",
+    "category": "Home Appliances",
+    "price": 54.99,
+    "image": "https://picsum.photos/seed/blender/300/300"
+  },
+  {
+    "id": 14,
+    "name": "Air Fryer",
+    "category": "Home Appliances",
+    "price": 99.99,
+    "image": "https://picsum.photos/seed/airfryer/300/300"
+  },
+  {
+    "id": 15,
+    "name": "Microwave Oven",
+    "category": "Home Appliances",
+    "price": 120.00,
+    "image": "https://picsum.photos/seed/microwave/300/300"
+  },
+  {
+    "id": 16,
+    "name": "LED Desk Lamp",
+    "category": "Home",
+    "price": 22.99,
+    "image": "https://picsum.photos/seed/desklamp/300/300"
+  },
+  {
+    "id": 17,
+    "name": "Office Chair",
+    "category": "Home",
+    "price": 149.99,
+    "image": "https://picsum.photos/seed/officechair/300/300"
+  },
+  {
+    "id": 18,
+    "name": "Notebook",
+    "category": "Stationery",
+    "price": 5.99,
+    "image": "https://picsum.photos/seed/notebook/300/300"
+  },
+  {
+    "id": 19,
+    "name": "Pen Set",
+    "category": "Stationery",
+    "price": 9.99,
+    "image": "https://picsum.photos/seed/penset/300/300"
+  },
+  {
+    "id": 20,
+    "name": "Water Bottle",
+    "category": "Sports",
+    "price": 12.99,
+    "image": "https://picsum.photos/seed/waterbottle/300/300"
+  },
+  {
+    "id": 21,
+    "name": "Yoga Mat",
+    "category": "Sports",
+    "price": 25.99,
+    "image": "https://picsum.photos/seed/yogamat/300/300"
+  },
+  {
+    "id": 22,
+    "name": "Football",
+    "category": "Sports",
+    "price": 18.99,
+    "image": "https://picsum.photos/seed/football/300/300"
+  },
+  {
+    "id": 23,
+    "name": "Basketball",
+    "category": "Sports",
+    "price": 21.99,
+    "image": "https://picsum.photos/seed/basketball/300/300"
+  },
+  {
+    "id": 24,
+    "name": "Smartphone",
+    "category": "Electronics",
+    "price": 299.99,
+    "image": "https://picsum.photos/seed/smartphone/300/300"
+  },
+  {
+    "id": 25,
+    "name": "Tablet",
+    "category": "Electronics",
+    "price": 199.99,
+    "image": "https://picsum.photos/seed/tablet/300/300"
+  },
+  {
+    "id": 26,
+    "name": "External Hard Drive",
+    "category": "Electronics",
+    "price": 59.99,
+    "image": "https://picsum.photos/seed/harddrive/300/300"
+  },
+  {
+    "id": 27,
+    "name": "Power Bank",
+    "category": "Accessories",
+    "price": 25.00,
+    "image": "https://picsum.photos/seed/powerbank/300/300"
+  },
+  {
+    "id": 28,
+    "name": "Gaming Chair",
+    "category": "Gaming",
+    "price": 179.99,
+    "image": "https://picsum.photos/seed/gamingchair/300/300"
+  },
+  {
+    "id": 29,
+    "name": "VR Headset",
+    "category": "Gaming",
+    "price": 249.99,
+    "image": "https://picsum.photos/seed/vrheadset/300/300"
+  },
+  {
+    "id": 30,
+    "name": "Action Camera",
+    "category": "Electronics",
+    "price": 129.99,
+    "image": "https://picsum.photos/seed/actioncamera/300/300"
+  }
+]

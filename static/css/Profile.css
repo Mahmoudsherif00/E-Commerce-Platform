@@ -1,0 +1,467 @@
+/* =============================================
+   Profile Page - CSS Stylesheet
+   Unified Teal Dark Theme
+   ============================================= */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Body ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    background-color: #005B5C;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cce6e6;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+/* ===== Container ===== */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ===== Profile Card ===== */
+.profile-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 20px;
+    padding: 36px;
+    animation: fadeInUp 0.5s ease both;
+}
+
+/* ===== Profile Header (avatar + name) ===== */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 30px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #334155;
+}
+
+/* Circle avatar with first letter of username */
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #007B7C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+    transition: transform 0.3s;
+}
+
+.avatar:hover {
+    transform: scale(1.06);
+}
+
+.user-info h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.user-info p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* ===== Stats Grid ===== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+/* Individual stat box */
+.stat-card {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 91, 92, 0.15);
+}
+
+.stat-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #6AB0B0;
+    margin-bottom: 6px;
+}
+
+.stat-label {
+    color: #94a3b8;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Generic Section ===== */
+.section {
+    margin-bottom: 30px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #334155;
+}
+
+.section:last-of-type {
+    border-bottom: none;
+}
+
+.section h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+/* ===== Form Box ===== */
+.form-box {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Input row: input + button side by side */
+.input-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Two column layout for expiry + cvv */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+/* Form labels */
+.form-label {
+    display: block;
+    font-size: 13px;
+    color: #94a3b8;
+    font-weight: 600;
+    margin-bottom: 6px;
+    margin-top: 12px;
+}
+
+/* Input fields */
+.form-input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background-color: #1e293b;
+    color: #f8fafc;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input:focus {
+    border-color: #007B7C;
+    box-shadow: 0 0 0 2px rgba(0, 123, 124, 0.15);
+}
+
+.form-input::placeholder {
+    color: #475569;
+}
+
+/* Teal button used in forms */
+.btn-blue {
+    padding: 10px 20px;
+    background-color: #007B7C;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+
+.btn-blue:hover {
+    background-color: #005B5C;
+    transform: translateY(-1px);
+}
+
+.btn-blue:active {
+    transform: scale(0.97);
+}
+
+/* Current card info text */
+.card-info {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 4px;
+}
+
+.card-info strong {
+    color: #6AB0B0;
+}
+
+/* ===== Transaction List ===== */
+.transaction-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Each transaction row */
+.transaction-item {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 14px;
+    transition: transform 0.2s;
+}
+
+.transaction-item:hover {
+    transform: translateX(3px);
+}
+
+.tx-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.tx-left {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Transaction type badge */
+.tx-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    margin-bottom: 6px;
+}
+
+.badge-credit {
+    background-color: rgba(52, 211, 153, 0.15);
+    color: #34d399;
+}
+
+.badge-wallet {
+    background-color: rgba(106, 176, 176, 0.15);
+    color: #6AB0B0;
+}
+
+.badge-cod {
+    background-color: rgba(251, 191, 36, 0.15);
+    color: #fbbf24;
+}
+
+.badge-default {
+    background-color: rgba(148, 163, 184, 0.15);
+    color: #94a3b8;
+}
+
+.tx-desc {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.tx-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.tx-id {
+    font-family: monospace;
+    font-size: 11px;
+    color: #475569;
+}
+
+/* Transaction product details */
+.tx-products {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px dashed #334155;
+}
+
+.tx-product-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+    font-size: 12px;
+}
+
+.tx-product-name {
+    color: #94a3b8;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding-right: 12px;
+}
+
+.tx-product-price {
+    color: #6AB0B0;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.transaction-desc {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.transaction-date {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* Positive amount (credits added) */
+.transaction-amount {
+    font-weight: 700;
+    color: #34d399;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+/* Negative amount (purchase) */
+.transaction-amount.negative {
+    color: #f87171;
+}
+
+/* Empty state and loading message */
+.empty-state,
+.loading-msg {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 14px;
+    border: 1px dashed #334155;
+    border-radius: 10px;
+}
+
+/* ===== Back Button ===== */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: transparent;
+    color: #94a3b8;
+    text-decoration: none;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.back-btn:hover {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border-color: #6AB0B0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-card {
+        padding: 20px;
+    }
+
+    .two-col {
+        grid-template-columns: 1fr;
+    }
+
+    .input-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .tx-main {
+        flex-direction: column;
+    }
+
+    .tx-meta {
+        gap: 6px;
+    }
+}

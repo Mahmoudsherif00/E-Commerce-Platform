@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | MyStore</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/Products.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-logo">🛒 MyStore</div>
+        <div class="nav-links">
+            <a href="{{ url_for('Products') }}">Products</a>
+            <a href="{{ url_for('Profile') }}">Profile</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </div>
+        <!-- Cart button shows item count badge -->
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart
+            <span id="cart-count" class="cart-badge">0</span>
+        </button>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Our Products</h1>
+        <p>Browse our collection and add items to your cart</p>
+    </header>
+
+    <!-- Category Filter -->
+    <div id="categories" class="category-filter"></div>
+
+    <!-- Products Grid -->
+    <main class="main-content">
+        <div id="products" class="products-grid">
+            <!-- Product cards are loaded here by JavaScript -->
+            <p id="loading-msg">Loading products...</p>
+        </div>
+
+        <!-- Pagination Buttons -->
+        <div id="pagination" class="pagination"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 MyStore. Built with Flask.</p>
+    </footer>
+
+    <!-- Cart Sidebar (hidden by default, opens from the right) -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart-btn" onclick="toggleCart()">✕</button>
+        </div>
+
+        <!-- Cart items list -->
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items are added here by JavaScript -->
+        </div>
+
+        <!-- Cart total and checkout button -->
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total" class="total-price">$0.00</span>
+            </div>
+            <button id="checkout-btn" onclick="goToCheckout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Dark overlay when cart is open -->
+    <div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
+
+    <!-- Link JavaScript file -->
+    <script src="{{ url_for('static', filename='js/Product.js') }}"></script>
+
+</body>
+
+</html>

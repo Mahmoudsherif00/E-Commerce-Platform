@@ -1,0 +1,174 @@
+/* =============================================
+   Admin Add User Page - CSS Stylesheet
+   Unified Teal Dark Theme
+   ============================================= */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Body ===== */
+body.admin-bg {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+}
+
+/* ===== Navbar ===== */
+.admin-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    background-color: #005B5C;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: translateY(-1px);
+}
+
+.nav-btn:active {
+    transform: scale(0.97);
+}
+
+/* ===== Page Center ===== */
+/* Centers the form card on the page */
+.page-center {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+}
+
+/* ===== Form Card ===== */
+.form-card {
+    width: 100%;
+    max-width: 480px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    animation: fadeInUp 0.5s ease both;
+}
+
+.form-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    text-align: right;
+    margin-bottom: 8px;
+}
+
+/* ===== Form Labels ===== */
+.form-label {
+    display: block;
+    font-size: 13px;
+    color: #94a3b8;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* ===== Inputs and Select ===== */
+.custom-input,
+.custom-select {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+    display: block;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.custom-input::placeholder {
+    color: #475569;
+}
+
+/* Teal border on focus */
+.custom-input:focus,
+.custom-select:focus {
+    border-color: #007B7C;
+    box-shadow: 0 0 0 2px rgba(0, 123, 124, 0.15);
+}
+
+/* Dropdown option colors */
+option {
+    background-color: #1e293b;
+    color: #f8fafc;
+}
+
+/* ===== Submit Button ===== */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #007B7C;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 6px;
+    transition: all 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #005B5C;
+    transform: translateY(-1px);
+}
+
+.submit-btn:active {
+    transform: scale(0.97);
+}

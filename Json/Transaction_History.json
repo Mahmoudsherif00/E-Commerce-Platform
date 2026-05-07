@@ -1,0 +1,45 @@
+[
+    {
+        "id": 1,
+        "transactions": [
+            {
+                "tx_id": "TXN-B45B95C8",
+                "date": "2026-05-07",
+                "time": "14:40:20",
+                "username": "Mahmoudsherif",
+                "payment_method": "Cash On Delivery",
+                "type": "Cash On Delivery",
+                "amount": -169.97,
+                "products": [
+                    {
+                        "title": "Gaming Mouse",
+                        "price": 29.99
+                    },
+                    {
+                        "title": "Mechanical Keyboard",
+                        "price": 79.99
+                    },
+                    {
+                        "title": "Sneakers",
+                        "price": 59.99
+                    }
+                ]
+            },
+            {
+                "tx_id": "TXN-BF17E049",
+                "date": "2026-05-07",
+                "time": "14:39:56",
+                "username": "Mahmoudsherif",
+                "payment_method": "Wallet Credit",
+                "type": "Wallet Payment",
+                "amount": -49.99,
+                "products": [
+                    {
+                        "title": "Wireless Headphones",
+                        "price": 49.99
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | MyStore</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/Signup.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <span class="nav-logo">🛒 MyStore</span>
+        <a href="{{ url_for('login') }}" class="nav-link">Sign In</a>
+    </nav>
+
+    <!-- Main content area -->
+    <main class="page-center">
+
+        <!-- Signup Card -->
+        <div class="signup-card">
+            <h2>Create Account</h2>
+            <p class="subtitle">Join MyStore and start shopping</p>
+
+            <form action="/save" method="post">
+                <input type="text" name="username" class="custom-input" placeholder="Full Name" required>
+                <input type="email" name="email" class="custom-input" placeholder="Email address" required>
+                <input type="password" name="password" class="custom-input" placeholder="Password (min 6 chars)"
+                    required minlength="6">
+                <button type="submit" class="signup-btn">Create Account</button>
+            </form>
+
+            <p class="bottom-link">
+                Already have an account?
+                <a href="{{ url_for('login') }}">Sign In</a>
+            </p>
+        </div>
+
+    </main>
+
+</body>
+
+</html>

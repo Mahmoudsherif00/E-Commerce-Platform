@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | MyStore</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+
+<body class="admin-bg">
+
+    <!-- Navigation Bar -->
+    <nav class="admin-navbar">
+        <span class="navbar-brand">⚙️ Admin Dashboard</span>
+        <div class="nav-actions">
+            <button class="nav-btn sync-btn" onclick="syncProducts()">🔄 Refresh Products</button>
+            <a href="{{ url_for('add_user') }}" class="nav-btn">+ Add User</a>
+            <a href="{{ url_for('logout') }}" class="nav-btn nav-btn-outline">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <!-- Assign Credits Card -->
+        <div class="admin-card credit-card-section">
+            <div class="admin-card-header">
+                <h4>💰 Assign Credits</h4>
+            </div>
+            <div class="credit-form">
+                <div class="credit-form-row">
+                    <div class="credit-field">
+                        <label class="form-label">Select User</label>
+                        <select id="credit-user" class="custom-select">
+                            <option value="">Loading users...</option>
+                        </select>
+                    </div>
+                    <div class="credit-field">
+                        <label class="form-label">Amount ($)</label>
+                        <input type="number" id="credit-amount" class="custom-input" placeholder="Enter amount" min="1" step="0.01">
+                    </div>
+                    <div class="credit-field credit-field-btn">
+                        <button id="assign-credit-btn" class="submit-btn" onclick="assignCredit()">Assign Credits</button>
+                    </div>
+                </div>
+                <div id="credit-feedback" class="credit-feedback"></div>
+            </div>
+        </div>
+
+        <!-- Users Table -->
+        <div class="admin-card">
+
+            <div class="admin-card-header">
+                <h4>👥 Registered Users</h4>
+                <span class="user-count">Total: {{ users | length }}</span>
+            </div>
+
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Username</th>
+                        <th>Email</th>
+                        <th>Credits</th>
+                        <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for user in users %}
+                    <tr>
+                        <td>{{ user.id }}</td>
+                        <td>{{ user.username }}</td>
+                        <td>{{ user.email }}</td>
+                        <td>${{ "%.2f"|format(user.get('credits', 0)|float) }}</td>
+                        <td>
+                            {% if user.role == 'Admin' %}
+                            <span class="role-badge role-admin">Admin</span>
+                            {% else %}
+                            <span class="role-badge role-user">User</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="5" class="empty-row">No users found.</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+
+    <script>
+        // =============================================
+        // Load users into the credit dropdown
+        // =============================================
+        document.addEventListener('DOMContentLoaded', loadUserDropdown);
+
+        async function loadUserDropdown() {
+            try {
+                const res = await fetch('/api/users');
+                const users = await res.json();
+                const select = document.getElementById('credit-user');
+                select.innerHTML = '<option value="">-- Choose a user --</option>';
+                users.forEach(u => {
+                    select.innerHTML += `<option value="${u.id}">${u.username} (ID: ${u.id})</option>`;
+                });
+            } catch (e) {
+                console.error('Failed to load users:', e);
+            }
+        }
+
+        // =============================================
+        // Assign credit to selected user
+        // =============================================
+        async function assignCredit() {
+            const userId = document.getElementById('credit-user').value;
+            const amount = document.getElementById('credit-amount').value;
+            const feedback = document.getElementById('credit-feedback');
+            const btn = document.getElementById('assign-credit-btn');
+
+            if (!userId || !amount || parseFloat(amount) <= 0) {
+                feedback.innerHTML = '<span class="fb-error">Please select a user and enter a valid amount.</span>';
+                return;
+            }
+
+            btn.disabled = true;
+            btn.textContent = 'Processing...';
+
+            try {
+                const res = await fetch('/admin/add_credits', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        user_id: parseInt(userId),
+                        amount: parseFloat(amount)
+                    })
+                });
+
+                const result = await res.json();
+
+                if (result.success) {
+                    feedback.innerHTML = `<span class="fb-success">✅ ${result.message} New balance: $${result.new_balance.toFixed(2)}</span>`;
+                    document.getElementById('credit-amount').value = '';
+                    // Reload the page after a short delay to update the table
+                    setTimeout(() => location.reload(), 1500);
+                } else {
+                    feedback.innerHTML = `<span class="fb-error">❌ ${result.message}</span>`;
+                }
+            } catch (e) {
+                feedback.innerHTML = '<span class="fb-error">❌ Network error. Please try again.</span>';
+            }
+
+            btn.disabled = false;
+            btn.textContent = 'Assign Credits';
+        }
+
+        // =============================================
+        // Sync products from Fake Store API
+        // =============================================
+        async function syncProducts() {
+            const btn = document.querySelector('.sync-btn');
+            btn.disabled = true;
+            btn.textContent = '⏳ Syncing...';
+
+            try {
+                const res = await fetch('/admin/sync_products', { method: 'POST' });
+                const result = await res.json();
+
+                if (result.success) {
+                    alert('✅ ' + result.message);
+                } else {
+                    alert('❌ ' + result.message);
+                }
+            } catch (e) {
+                alert('❌ Network error. Could not sync products.');
+            }
+
+            btn.disabled = false;
+            btn.textContent = '🔄 Refresh Products';
+        }
+    </script>
+
+</body>
+
+</html>

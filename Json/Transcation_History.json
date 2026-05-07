@@ -1,0 +1,156 @@
+[
+    {
+        "id": 1,
+        "transactions": [
+            {
+                "tx_id": "TXN-1E1A2133",
+                "date": "2026-05-07",
+                "time": "11:48:18",
+                "username": "Mahmoudsherif",
+                "admin": "dad",
+                "payment_method": "Admin Credit",
+                "type": "Credit Added",
+                "amount": 665.0,
+                "products": []
+            },
+            {
+                "description": "Purchase: 1 item(s)",
+                "date": "2026-05-06 18:44",
+                "amount": -15.99
+            },
+            {
+                "description": "Purchase: 3 item(s)",
+                "date": "2026-05-06 18:43",
+                "amount": -88.28
+            },
+            {
+                "description": "Purchase: 2 item(s)",
+                "date": "2026-05-03 02:01",
+                "amount": -1055.98
+            },
+            {
+                "description": "Credit Top-up",
+                "date": "2026-05-03 02:01",
+                "amount": 100.0
+            },
+            {
+                "description": "Credit Top-up",
+                "date": "2026-05-03 02:00",
+                "amount": 6565.0
+            },
+            {
+                "description": "Purchase: 1 items",
+                "date": "2026-05-03 01:41",
+                "amount": -22.3
+            },
+            {
+                "description": "Purchase: 1 items",
+                "date": "2026-05-03 01:41",
+                "amount": -22.3
+            },
+            {
+                "description": "Purchase: 2 items",
+                "date": "2026-05-03 01:41",
+                "amount": -78.29
+            },
+            {
+                "description": "Purchase: 1 items",
+                "date": "2026-05-03 00:54",
+                "amount": -55.99
+            },
+            {
+                "description": "Purchase: 1 items",
+                "date": "2026-05-03 00:54",
+                "amount": -55.99
+            },
+            {
+                "description": "Purchase: 1 items",
+                "date": "2026-05-03 00:47",
+                "amount": -55.99
+            },
+            {
+                "description": "Purchase: 2 items",
+                "date": "2026-05-03 00:46",
+                "amount": -71.98
+            },
+            {
+                "description": "test",
+                "date": "2026-05-02T19:58:25.850126",
+                "amount": 22
+            },
+            {
+                "description": "test",
+                "date": "2026-05-02T19:58:25.850126",
+                "amount": 22
+            },
+            {
+                "description": "test",
+                "date": "2026-05-02T19:58:25.850126",
+                "amount": -2
+            },
+            {}
+        ]
+    },
+    {
+        "id": 17,
+        "transactions": [
+            {
+                "description": "Purchase: 1 items",
+                "date": "2026-05-03 01:25",
+                "amount": -15.99
+            },
+            {
+                "description": "Purchase: 1 items",
+                "date": "2026-05-03 01:24",
+                "amount": -22.3
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "transactions": [
+            {
+                "description": "Purchase: 3 item(s)",
+                "date": "2026-05-03 21:36",
+                "amount": -918.99
+            },
+            {
+                "description": "Credit Top-up",
+                "date": "2026-05-03 21:36",
+                "amount": 65655.0
+            }
+        ]
+    },
+    {
+        "id": 0,
+        "transactions": [
+            {
+                "tx_id": "TXN-0FC21A80",
+                "date": "2026-05-07",
+                "time": "11:48:28",
+                "username": "MAHMOUD",
+                "admin": "dad",
+                "payment_method": "Admin Credit",
+                "type": "Credit Added",
+                "amount": 56.0,
+                "products": []
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "transactions": [
+            {
+                "tx_id": "TXN-93468485",
+                "date": "2026-05-07",
+                "time": "14:28:06",
+                "username": "Mayer",
+                "admin": "add",
+                "payment_method": "Admin Credit",
+                "type": "Credit Added",
+                "amount": 50000.0,
+                "products": []
+            }
+        ]
+    }
+]

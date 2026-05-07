@@ -1,0 +1,196 @@
+[
+    {
+        "id": 0,
+        "username": "MAHMOUD",
+        "email": "SAD@gmail.com",
+        "password": "564654",
+        "role": "user",
+        "credits": 56.0
+    },
+    {
+        "id": 1,
+        "username": "Mahmoudsherif",
+        "email": "Mahmoud@gmail.com",
+        "password": "3232",
+        "role": "user",
+        "credits": 6220.920000000001
+    },
+    {
+        "id": 2,
+        "username": "dad",
+        "email": "dsad@madsa",
+        "password": "d6as",
+        "role": "Admin"
+    },
+    {
+        "username": "sas",
+        "email": "saas@sda",
+        "password": "2323",
+        "role": "User",
+        "id": 3
+    },
+    {
+        "username": "Mohamed Fathi",
+        "email": "MohamedFathi@gmail.com",
+        "password": "2323",
+        "role": "User",
+        "id": 4
+    },
+    {
+        "username": "fdsa",
+        "email": "fa@gmailca",
+        "password": "fsfa",
+        "role": "User",
+        "id": 5
+    },
+    {
+        "username": "daa",
+        "email": "ay11@erzi.me",
+        "password": "das",
+        "role": "User",
+        "id": 6
+    },
+    {
+        "username": "ad",
+        "email": "dsad@da",
+        "password": "dadsa",
+        "role": "User",
+        "id": 7
+    },
+    {
+        "username": "adadasdadada",
+        "email": "dad@fsfsa",
+        "password": "dasd",
+        "role": "User",
+        "id": 8
+    },
+    {
+        "username": "add",
+        "email": "dad@fsfsada",
+        "password": "23131",
+        "role": "Admin",
+        "id": 9
+    },
+    {
+        "username": "dada",
+        "email": "dasda@sad",
+        "password": "dadsaa",
+        "role": "User",
+        "id": 10
+    },
+    {
+        "username": "sa",
+        "email": "da2dad@ad",
+        "password": "dasd",
+        "role": "User",
+        "id": 11
+    },
+    {
+        "username": "da",
+        "email": "dsa@dad",
+        "password": "65",
+        "role": "User",
+        "credits": 0,
+        "transactions": [],
+        "id": 12
+    },
+    {
+        "username": "\u064a\u0633\u0634\u064a",
+        "email": "xasd@da",
+        "password": "sdas",
+        "role": "User",
+        "credits": 0,
+        "transactions": [],
+        "id": 13
+    },
+    {
+        "username": "das",
+        "email": "dsa@fads",
+        "password": "dada",
+        "role": "User",
+        "credits": 0,
+        "transactions": [],
+        "id": 14
+    },
+    {
+        "username": "m",
+        "email": "m@a",
+        "password": "m",
+        "role": "User",
+        "credits": 0,
+        "transactions": [],
+        "id": 15
+    },
+    {
+        "username": "Mahmo",
+        "email": "dad@asd",
+        "password": "323232",
+        "role": "User",
+        "credits": 0,
+        "transactions": [],
+        "id": 16
+    },
+    {
+        "username": "Mohamed_Fathi",
+        "email": "MohamedFathi1@gmail.com",
+        "password": "1234",
+        "role": "User",
+        "credits": 59620.71,
+        "transactions": [],
+        "id": 17
+    },
+    {
+        "username": "Mas",
+        "email": "dsad@dad",
+        "password": "dadsa",
+        "role": "Admin",
+        "credits": 0,
+        "transactions": [],
+        "id": 18
+    },
+    {
+        "id": 19,
+        "username": "dada",
+        "email": "asa@gmafa",
+        "password": "131da23",
+        "role": "User",
+        "credits": 0,
+        "transactions": []
+    },
+    {
+        "id": 20,
+        "username": "Abdelrhman",
+        "email": "boody@gmail.com",
+        "password": "323232",
+        "role": "User",
+        "credits": 64736.01,
+        "transactions": []
+    },
+    {
+        "id": 21,
+        "username": "Mohamed",
+        "email": "Mohamed@da",
+        "password": "232323",
+        "role": "User",
+        "credits": 0,
+        "transactions": []
+    },
+    {
+        "id": 22,
+        "username": "Mayer",
+        "email": "Mayer@da",
+        "password": "232323",
+        "role": "User",
+        "credits": 50000.0,
+        "transactions": []
+    },
+    {
+        "id": 23,
+        "username": "fs",
+        "email": "da@dad",
+        "password": "2656556",
+        "role": "Admin",
+        "credits": 0,
+        "transactions": []
+    }
+]

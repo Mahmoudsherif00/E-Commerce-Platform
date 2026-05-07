@@ -1,0 +1,351 @@
+/* =============================================
+   Admin Dashboard - CSS Stylesheet
+   Unified Teal Dark Theme
+   ============================================= */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* --- Reset & Base --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+body.admin-bg {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+}
+
+/* =============================================
+   NAVIGATION BAR
+   ============================================= */
+.admin-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 30px;
+    background-color: #005B5C;
+    color: #f8fafc;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.nav-btn {
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.2s;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: translateY(-1px);
+}
+
+.nav-btn:active {
+    transform: scale(0.97);
+}
+
+.nav-btn-outline {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.nav-btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* =============================================
+   CONTAINER
+   ============================================= */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* =============================================
+   ADMIN CARD
+   ============================================= */
+.admin-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 24px;
+    animation: fadeInUp 0.5s ease both;
+}
+
+.admin-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.admin-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid #334155;
+    background-color: rgba(0, 91, 92, 0.06);
+}
+
+.admin-card-header h4 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.user-count {
+    font-size: 13px;
+    color: #6AB0B0;
+    font-weight: 600;
+    background-color: rgba(106, 176, 176, 0.1);
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+/* =============================================
+   CREDIT MANAGEMENT FORM
+   ============================================= */
+.credit-card-section {
+    border-color: rgba(0, 123, 124, 0.3);
+}
+
+.credit-form {
+    padding: 24px;
+}
+
+.credit-form-row {
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.credit-field {
+    flex: 1;
+    min-width: 180px;
+}
+
+.credit-field-btn {
+    min-width: 160px;
+    flex: 0 0 auto;
+}
+
+.credit-form .form-label {
+    display: block;
+    font-size: 12px;
+    color: #94a3b8;
+    font-weight: 600;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.credit-form .custom-select,
+.credit-form .custom-input {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.credit-form .custom-select:focus,
+.credit-form .custom-input:focus {
+    border-color: #007B7C;
+    box-shadow: 0 0 0 2px rgba(0, 123, 124, 0.15);
+}
+
+.credit-form .custom-input::placeholder {
+    color: #475569;
+}
+
+.credit-form .submit-btn {
+    width: 100%;
+    padding: 11px 20px;
+    background-color: #007B7C;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.2s;
+}
+
+.credit-form .submit-btn:hover {
+    background-color: #005B5C;
+    transform: translateY(-1px);
+}
+
+.credit-form .submit-btn:active {
+    transform: scale(0.97);
+}
+
+.credit-form .submit-btn:disabled {
+    background-color: #334155;
+    color: #64748b;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Feedback messages */
+.credit-feedback {
+    margin-top: 14px;
+    min-height: 20px;
+}
+
+.fb-success {
+    color: #34d399;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.fb-error {
+    color: #f87171;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Dropdown option colors */
+option {
+    background-color: #1e293b;
+    color: #f8fafc;
+}
+
+/* =============================================
+   ADMIN TABLE
+   ============================================= */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table thead {
+    background-color: rgba(0, 91, 92, 0.08);
+}
+
+.admin-table th {
+    padding: 14px 20px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #94a3b8;
+    border-bottom: 1px solid #334155;
+}
+
+.admin-table td {
+    padding: 14px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid #1e293b;
+    transition: background-color 0.15s;
+}
+
+.admin-table tbody tr:hover {
+    background-color: rgba(0, 91, 92, 0.04);
+}
+
+.admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.empty-row {
+    text-align: center;
+    color: #64748b;
+    padding: 30px !important;
+}
+
+/* =============================================
+   ROLE BADGES
+   ============================================= */
+.role-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.role-admin {
+    background-color: rgba(0, 123, 124, 0.15);
+    color: #6AB0B0;
+}
+
+.role-user {
+    background-color: rgba(148, 163, 184, 0.1);
+    color: #94a3b8;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 768px) {
+    .admin-navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 14px 16px;
+    }
+
+    .nav-actions {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .admin-table {
+        font-size: 12px;
+    }
+
+    .admin-table th,
+    .admin-table td {
+        padding: 10px 12px;
+    }
+
+    .credit-form-row {
+        flex-direction: column;
+    }
+
+    .credit-field {
+        min-width: 100%;
+    }
+}
